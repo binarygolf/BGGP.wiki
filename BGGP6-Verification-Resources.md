@@ -1,5 +1,7 @@
 Keeping some stuff here that may be useful
 
+Refer to the [full verifier guide](https://github.com/binarygolf/BGGP/wiki/BGGP-Verifier-Guide) for more info! 
+
 ## Table template for new file types
 
 ```
