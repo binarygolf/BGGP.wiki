@@ -16,24 +16,7 @@ We recommend the following
 
 BGGP now takes in new entries via Github Issues here: https://github.com/binarygolf/BGGP/issues
 
-An entry will be a filled out copy of this template.
-```
----BEGIN BGGPx---
-Submit Date: 
-BGGP Challenge Number:
-Author: 
-Contact Info (Optional): 
-Online Presence (Website/Social Media): 
-Target File Type: 
-File Size: 
-SHA256 Hash: 
-Target Environment (How do we run the file?): 
-Any additional info?: 
-Link to PoC video, screenshot, or console output, if any: 
-Link to writeup, if any: 
-File contents (base64 encoded please): 
----END BGGPx---
-```
+An entry will be a filled out copy of the BGGP entry template here: https://github.com/binarygolf/BGGP/blob/main/.github/ISSUE_TEMPLATE/bggp-entry.md
 
 - Look at issues that have both "BGGP Entry" and "Needs Verification" tags.
 - Check if the entry is a new entry, or an update to an existing entry. Note that people can only submit one update per entry per BGGP!
@@ -50,13 +33,13 @@ File contents (base64 encoded please):
 - Once verified, fill out a verification stub
 
 ```
----BEGIN VERIFICATION---
-Reviewer:
-Review Date:
-SHA256: 
-Score: 
-Note: 
----END VERIFICATION---
+## Verification 
+
+- Reviewer: 
+- Review Date: 
+- SHA256: 
+- Score: 
+- Note: 
 ```
 
 This is how scores are calculated:
