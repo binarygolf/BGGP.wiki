@@ -53,9 +53,9 @@ The main modifier for BGGP is whether or not they submitted a writeup, which add
 
 ## 3. Adding An Entry To The Repo
 
-- In the year directory (eg `2024/`), create a subdirectory in the `entries/` directory named after the authors name. Then create a file named `AUTHOR.FILETYPE(S).TXT`
-> **PROTIP:** You can do this at the same time in the Github webapp, if you type `authorname/authorname.filetype.txt` in the file name field ;)
-- Paste the contents of their BGGPx entry and your verification stub
+- In the year directory (eg `2025/`), create a subdirectory in the `entries/` directory named after the authors name. Then create a file named `author.filetype.md`
+> **PROTIP:** You can do this at the same time in the Github webapp, if you type `authorname/authorname.filetype.md` in the file name field ;)
+- Paste the contents of their entry and your verification stub
 - Update the README of the year with their entry and file size. (See Below)
 
 Since we are doing this all by file type, put the new entry in the part of the document that has entries for the given file type. If it's a new file type, see Step 3.1
