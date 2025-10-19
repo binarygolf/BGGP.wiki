@@ -1,5 +1,12 @@
 Keeping some stuff here that may be useful
 
+## Table template for new file types
+
+```
+| Size | Author | Type | BGGP | Score | Issue | Writeup | Note |
+|------|--------|------|------|-------|-------|---------|------|
+```
+
 ## Palindrome Validator for BGGP1
 
 This script will reverse a file and display the hashes to verify that it is a palindrome:
