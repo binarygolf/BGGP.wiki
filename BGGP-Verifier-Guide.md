@@ -49,7 +49,7 @@ FinalScore = BasePoints + Modifiers
 ```
 The FinalScore should be in the score field.
 
-The main modifier for BGGP is whether or not they submitted a writeup, which adds 1024 points to their score. If we have any other scoring modifiers you can add those too. 
+The main modifier for BGGP is whether or not they submitted a writeup, which adds 256 points to their score. If we have any other scoring modifiers you can add those too. 
 
 ## 3. Adding An Entry To The Repo
 
